@@ -47,7 +47,7 @@ node --test
 
 ## Credits
 
-Built for the Silicon Valley Buildathon from Pintu Kumar's PasteBench brief. The interface, inline SVG icons, and sample data were created for PasteBench. No reused assets or third-party libraries.
+Built for the Silicon Valley Buildathon from the maintainer's PasteBench brief. The interface, inline SVG icons, and sample data were created for PasteBench. No reused assets or third-party libraries.
 
 ## Iteration log
 
